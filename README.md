@@ -13,10 +13,10 @@ I work on **embedded systems and real-time signal processing**, and I'm heading 
 
 ## Skills
 
-**Embedded:** ESP32 / ESP32-S3, real-time firmware, I2S audio, PWM, sensors and actuators
-**Signal processing:** adaptive filtering (LMS / FxLMS), system identification, FFT and spectral analysis
-**Programming:** C++, Python, Java, JavaScript, SQL
-**IoT and web:** MQTT, Node.js, Express, Socket.io, MongoDB
+- **Embedded:** ESP32 / ESP32-S3, real-time firmware, I2S audio, PWM, sensors and actuators
+- **Signal processing:** adaptive filtering (LMS / FxLMS), system identification, FFT and spectral analysis
+- **Programming:** C++, Python, Java, JavaScript, SQL
+- **IoT and web:** MQTT, Node.js, Express, Socket.io, MongoDB
 
 ## Contact
 
